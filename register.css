@@ -1,0 +1,86 @@
+body{
+    background-image: linear-gradient(to bottom,darkgoldenrod,grey);
+    background-size: 100% 800px;
+    background-repeat: no-repeat;
+}
+#register{
+    background-color:white;
+    width:40%;
+    height: 700px;
+    transform: translate(500px,0px);
+}
+form{
+    transform: translate(100px,100px);
+}
+label{
+    color: darkgoldenrod;
+    font-weight: bold;
+    font-size: 25px;
+    
+}
+input{
+    width: 60%;
+    height: 30px;
+    border-radius: 50px 50px;
+    font-size: 20px;
+}
+#b{
+    color: red;
+}
+#log-btn{
+    transform: translate(-300px,90px);
+    color:blue;
+    background-color:grey;
+    width:200px;
+    height: 40px;
+    border-radius: 50px 50px;   
+    font-weight: bold;
+}
+#google-img,#face-img{
+    border-radius: 50px;
+}
+#google{
+    border:black solid 2px;
+    transform: translate(-80px,120px);
+    width:200px;
+    height: 40px;
+    color:blue;
+    font-weight: bold;
+
+}
+#google-img{
+    transform: translate(-480px,130px);
+}
+#face{
+    transform: translate(80px,119px);
+    border:black solid 2px;
+    width:200px;
+    height: 40px;
+    color:blue;
+    font-weight: bold;
+}
+#face-img{
+    transform: translate(-150px,130px);
+}
+#log-btn:active{
+    background-color: rgb(165, 164, 164);
+    letter-spacing: 2px;
+}
+#google:active,#face:active{
+    background-color:rgb(165, 164, 164);
+    letter-spacing: 1px;
+}
+#check{
+    background-color: black;
+    width:30%;
+    color: white;
+    height: 40px;
+    transform: translate(1050px,0);
+    border-radius: 50px 50px;
+}
+#img-check{
+    transform: translate(0,5px);
+}
+.check{
+    display: none;
+}
